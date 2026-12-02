@@ -1,0 +1,44 @@
+<!doctype html>
+<html>
+    <head>
+    <meta charset="utf-8">
+    <title>Grid Layout</title>
+    <style>
+        body{
+            background: whitesmoke;
+        } main {
+            width: 800px;
+            height: 867px;
+            background: white;
+            border: 1px solid gray;
+            margin: 0 auto;
+            display: grid;
+            grid-template: auto auto / auto auto;
+        } main img {
+            width: 400px;
+            height: auto;
+        } main img:nth-child(1) {
+            background: lightblue;
+            grid-area: 1/ 1 / 1 / 1;
+        } main img:nth-child(2) {
+            background: rgb(186, 230, 173);
+            grid-area: 2/ 1 / 2 / 1;
+        } main img:nth-child(3) {
+            background: rgb(217, 173, 230);
+            grid-area: 1/ 2 / 1 / 2;
+        } main img:nth-child(4) {
+            background: rgb(217, 173, 230);
+            grid-area: 2/ 2 / 2 / 2;
+        }
+    </style>
+    </head>
+
+    <body>
+        <main>
+            <img src="john-price-UdgvzNom0Xs-unsplash.jpg">
+            <img src="aaron-wilson-qIHtrP2V3C8-unsplash.jpg">
+            <img src="filip-bunkens-R5SrmZPoO40-unsplash.jpg">
+            <img src="dmitrii-shirnin-_z6-Q5ap7Z8-unsplash.jpg">
+        </main>
+    </body>
+</html>
